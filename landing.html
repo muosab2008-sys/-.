@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مهنتي تبوك - منصة التوجيه المهني</title>
+    <link rel="stylesheet" href="landing-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 2L4 8V14C4 22 10 28 16 30C22 28 28 22 28 14V8L16 2Z" fill="currentColor"/>
+                        <path d="M16 10L12 12V16L16 18L20 16V12L16 10Z" fill="white"/>
+                    </svg>
+                    <span>مهنتي تبوك</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">المميزات</a>
+                    <a href="#specializations">التخصصات</a>
+                    <a href="#workshops">الورش</a>
+                    <a href="#about">من نحن</a>
+                    <a href="#contact">تواصل معنا</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="index.html" class="btn-secondary">تسجيل الدخول</a>
+                    <a href="index.html#register" class="btn-primary">ابدأ الآن</a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-badge">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 1L10 6L15 6.5L11 10L12 15L8 12.5L4 15L5 10L1 6.5L6 6L8 1Z" fill="currentColor"/>
+                        </svg>
+                        <span>منصة التوجيه المهني الأولى في تبوك</span>
+                    </div>
+                    <h1 class="hero-title">
+                        اكتشف مسارك المهني
+                        <span class="gradient-text">وابدأ رحلة نجاحك</span>
+                    </h1>
+                    <p class="hero-description">
+                        منصة متكاملة تساعدك على اكتشاف ميولك المهنية، تطوير مهاراتك، والحصول على فرص تدريبية مميزة في منطقة تبوك
+                    </p>
+                    <div class="hero-actions">
+                        <a href="test.html" class="btn-primary btn-lg">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 2C5.58 2 2 5.58 2 10C2 14.42 5.58 18 10 18C14.42 18 18 14.42 18 10C18 5.58 14.42 2 10 2ZM13 11H11V13C11 13.55 10.55 14 10 14C9.45 14 9 13.55 9 13V11H7C6.45 11 6 10.55 6 10C6 9.45 6.45 9 7 9H9V7C9 6.45 9.45 6 10 6C10.55 6 11 6.45 11 7V9H13C13.55 9 14 9.45 14 10C14 10.55 13.55 11 13 11Z" fill="currentColor"/>
+                            </svg>
+                            ابدأ الاختبار المهني
+                        </a>
+                        <a href="#features" class="btn-secondary btn-lg">
+                            <span>تعرف على المزيد</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 4L8.59 5.41L13.17 10L8.59 14.59L10 16L16 10L10 4Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">5000+</div>
+                            <div class="stat-label">مستخدم نشط</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">ورشة عمل</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">نسبة الرضا</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-card card-1">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7V17C2 20.31 6.84 23 12 23C17.16 23 22 20.31 22 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-title">اختبار الميول المهنية</div>
+                            <div class="card-progress">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                                <span>75%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="visual-card card-2">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 6H16V4C16 2.89 15.11 2 14 2H10C8.89 2 8 2.89 8 4V6H4C2.89 6 2.01 6.89 2.01 8L2 19C2 20.11 2.89 21 4 21H20C21.11 21 22 20.11 22 19V8C22 6.89 21.11 6 20 6ZM10 4H14V6H10V4Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-title">ورش العمل المتاحة</div>
+                            <div class="card-number">12</div>
+                        </div>
+                    </div>
+                    <div class="visual-card card-3">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M16 11C17.66 11 18.99 9.66 18.99 8C18.99 6.34 17.66 5 16 5C14.34 5 13 6.34 13 8C13 9.66 14.34 11 16 11ZM8 11C9.66 11 10.99 9.66 10.99 8C10.99 6.34 9.66 5 8 5C6.34 5 5 6.34 5 8C5 9.66 6.34 11 8 11ZM8 13C5.67 13 1 14.17 1 16.5V19H15V16.5C15 14.17 10.33 13 8 13ZM16 13C15.71 13 15.38 13.02 15.03 13.05C16.19 13.89 17 15.02 17 16.5V19H23V16.5C23 14.17 18.33 13 16 13Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-title">المستخدمون النشطون</div>
+                            <div class="card-avatars">
+                                <div class="avatar">م</div>
+                                <div class="avatar">س</div>
+                                <div class="avatar">ع</div>
+                                <div class="avatar-more">+99</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">المميزات</div>
+                <h2 class="section-title">لماذا تختار مهنتي تبوك؟</h2>
+                <p class="section-description">نوفر لك كل ما تحتاجه لبناء مستقبل مهني ناجح</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4L4 10V16C4 23 10 28 16 30C22 28 28 23 28 16V10L16 4Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">اختبار الميول المهنية</h3>
+                    <p class="feature-description">اختبار علمي متطور يساعدك على اكتشاف ميولك المهنية وتحديد المسار الأنسب لك</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M26 6H22V4C22 2.9 21.1 2 20 2H12C10.9 2 10 2.9 10 4V6H6C4.9 6 4 6.9 4 8V26C4 27.1 4.9 28 6 28H26C27.1 28 28 27.1 28 26V8C28 6.9 27.1 6 26 6ZM12 4H20V6H12V4Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">ورش عمل تدريبية</h3>
+                    <p class="feature-description">ورش عمل متنوعة يقدمها خبراء في مختلف المجالات لتطوير مهاراتك المهنية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2C8.27 2 2 8.27 2 16C2 23.73 8.27 30 16 30C23.73 30 30 23.73 30 16C30 8.27 23.73 2 16 2ZM16 6C18.21 6 20 7.79 20 10C20 12.21 18.21 14 16 14C13.79 14 12 12.21 12 10C12 7.79 13.79 6 16 6ZM16 26C12.67 26 9.8 24.34 8 21.84C8.04 19.29 13.33 17.88 16 17.88C18.67 17.88 23.96 19.29 24 21.84C22.2 24.34 19.33 26 16 26Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">استشارات مهنية</h3>
+                    <p class="feature-description">احصل على استشارات مهنية من خبراء متخصصين لمساعدتك في اتخاذ القرارات الصحيحة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M28 4H4C2.9 4 2 4.9 2 6V22C2 23.1 2.9 24 4 24H12L16 28L20 24H28C29.1 24 30 23.1 30 22V6C30 4.9 29.1 4 28 4Z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">مجتمع تفاعلي</h3>
+                    <p class="feature-description">انضم إلى مجتمع من الطلاب والمهنيين وشارك تجاربك واستفد من خبرات الآخرين</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2L2 8V14C2 22 8 28 16 30C24 28 30 22 30 14V8L16 2Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">شهادات معتمدة</h3>
+                    <p class="feature-description">احصل على شهادات معتمدة بعد إكمال الورش والدورات التدريبية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2C8.27 2 2 8.27 2 16C2 23.73 8.27 30 16 30C23.73 30 30 23.73 30 16C30 8.27 23.73 2 16 2ZM22 17H17V22C17 22.55 16.55 23 16 23C15.45 23 15 22.55 15 22V17H10C9.45 17 9 16.55 9 16C9 15.45 9.45 15 10 15H15V10C15 9.45 15.45 9 16 9C16.55 9 17 9.45 17 10V15H22C22.55 15 23 15.45 23 16C23 16.55 22.55 17 22 17Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">فرص وظيفية</h3>
+                    <p class="feature-description">تواصل مع أصحاب العمل واحصل على فرص وظيفية وتدريبية في منطقة تبوك</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations Section -->
+    <section id="specializations" class="specializations">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">التخصصات</div>
+                <h2 class="section-title">استكشف المجالات المهنية</h2>
+                <p class="section-description">تعرف على مختلف التخصصات والمسارات المهنية المتاحة</p>
+            </div>
+            <div class="specializations-grid">
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="/placeholder.svg?height=200&width=300" alt="التقنية والبرمجة">
+                    </div>
+                    <div class="spec-content">
+                        <h3 class="spec-title">التقنية والبرمجة</h3>
+                        <p class="spec-description">تطوير البرمجيات، الذكاء الاصطناعي، أمن المعلومات</p>
+                        <div class="spec-stats">
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 1L10 6L15 6.5L11 10L12 15L8 12.5L4 15L5 10L1 6.5L6 6L8 1Z" fill="currentColor"/>
+                                </svg>
+                                <span>15 ورشة</span>
+                            </div>
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 2C4.69 2 2 4.69 2 8C2 11.31 4.69 14 8 14C11.31 14 14 11.31 14 8C14 4.69 11.31 2 8 2ZM8 4C9.1 4 10 4.9 10 6C10 7.1 9.1 8 8 8C6.9 8 6 7.1 6 6C6 4.9 6.9 4 8 4ZM8 12.2C6.5 12.2 5.29 11.16 4.8 9.98C4.81 8.81 7.33 8.2 8 8.2C8.67 8.2 11.19 8.81 11.2 9.98C10.71 11.16 9.5 12.2 8 12.2Z" fill="currentColor"/>
+                                </svg>
+                                <span>1200+ طالب</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="/placeholder.svg?height=200&width=300" alt="الإدارة والأعمال">
+                    </div>
+                    <div class="spec-content">
+                        <h3 class="spec-title">الإدارة والأعمال</h3>
+                        <p class="spec-description">إدارة الأعمال، التسويق، ريادة الأعمال</p>
+                        <div class="spec-stats">
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 1L10 6L15 6.5L11 10L12 15L8 12.5L4 15L5 10L1 6.5L6 6L8 1Z" fill="currentColor"/>
+                                </svg>
+                                <span>12 ورشة</span>
+                            </div>
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 2C4.69 2 2 4.69 2 8C2 11.31 4.69 14 8 14C11.31 14 14 11.31 14 8C14 4.69 11.31 2 8 2ZM8 4C9.1 4 10 4.9 10 6C10 7.1 9.1 8 8 8C6.9 8 6 7.1 6 6C6 4.9 6.9 4 8 4ZM8 12.2C6.5 12.2 5.29 11.16 4.8 9.98C4.81 8.81 7.33 8.2 8 8.2C8.67 8.2 11.19 8.81 11.2 9.98C10.71 11.16 9.5 12.2 8 12.2Z" fill="currentColor"/>
+                                </svg>
+                                <span>950+ طالب</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="/placeholder.svg?height=200&width=300" alt="الصحة والطب">
+                    </div>
+                    <div class="spec-content">
+                        <h3 class="spec-title">الصحة والطب</h3>
+                        <p class="spec-description">الطب، التمريض، الصيدلة، العلاج الطبيعي</p>
+                        <div class="spec-stats">
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 1L10 6L15 6.5L11 10L12 15L8 12.5L4 15L5 10L1 6.5L6 6L8 1Z" fill="currentColor"/>
+                                </svg>
+                                <span>10 ورشة</span>
+                            </div>
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 2C4.69 2 2 4.69 2 8C2 11.31 4.69 14 8 14C11.31 14 14 11.31 14 8C14 4.69 11.31 2 8 2ZM8 4C9.1 4 10 4.9 10 6C10 7.1 9.1 8 8 8C6.9 8 6 7.1 6 6C6 4.9 6.9 4 8 4ZM8 12.2C6.5 12.2 5.29 11.16 4.8 9.98C4.81 8.81 7.33 8.2 8 8.2C8.67 8.2 11.19 8.81 11.2 9.98C10.71 11.16 9.5 12.2 8 12.2Z" fill="currentColor"/>
+                                </svg>
+                                <span>800+ طالب</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="spec-card">
+                    <div class="spec-image">
+                        <img src="/placeholder.svg?height=200&width=300" alt="الهندسة">
+                    </div>
+                    <div class="spec-content">
+                        <h3 class="spec-title">الهندسة</h3>
+                        <p class="spec-description">الهندسة المدنية، الكهربائية، الميكانيكية</p>
+                        <div class="spec-stats">
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 1L10 6L15 6.5L11 10L12 15L8 12.5L4 15L5 10L1 6.5L6 6L8 1Z" fill="currentColor"/>
+                                </svg>
+                                <span>8 ورشة</span>
+                            </div>
+                            <div class="spec-stat">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M8 2C4.69 2 2 4.69 2 8C2 11.31 4.69 14 8 14C11.31 14 14 11.31 14 8C14 4.69 11.31 2 8 2ZM8 4C9.1 4 10 4.9 10 6C10 7.1 9.1 8 8 8C6.9 8 6 7.1 6 6C6 4.9 6.9 4 8 4ZM8 12.2C6.5 12.2 5.29 11.16 4.8 9.98C4.81 8.81 7.33 8.2 8 8.2C8.67 8.2 11.19 8.81 11.2 9.98C10.71 11.16 9.5 12.2 8 12.2Z" fill="currentColor"/>
+                                </svg>
+                                <span>650+ طالب</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">ابدأ رحلتك المهنية اليوم</h2>
+                <p class="cta-description">انضم إلى آلاف الطلاب الذين اكتشفوا مسارهم المهني معنا</p>
+                <div class="cta-actions">
+                    <a href="test.html" class="btn-primary btn-lg">ابدأ الاختبار المجاني</a>
+                    <a href="#contact" class="btn-secondary btn-lg">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">تواصل معنا</div>
+                <h2 class="section-title">نحن هنا لمساعدتك</h2>
+                <p class="section-description">لديك سؤال أو استفسار؟ تواصل معنا وسنرد عليك في أقرب وقت</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@mihnati-tabuk.sa</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>الهاتف</h3>
+                            <p>+966 14 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h3>العنوان</h3>
+                            <p>تبوك، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">الاسم</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">الموضوع</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">الرسالة</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary btn-lg">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2L4 8V14C4 22 10 28 16 30C22 28 28 22 28 14V8L16 2Z" fill="currentColor"/>
+                            <path d="M16 10L12 12V16L16 18L20 16V12L16 10Z" fill="white"/>
+                        </svg>
+                        <span>مهنتي تبوك</span>
+                    </div>
+                    <p class="footer-description">منصة التوجيه المهني الأولى في منطقة تبوك، نساعدك على اكتشاف مسارك المهني وبناء مستقبل ناجح</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="تويتر">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M6.29 18.25c7.55 0 11.67-6.25 11.67-11.67 0-.18 0-.35-.01-.53A8.35 8.35 0 0020 3.92a8.18 8.18 0 01-2.36.65 4.12 4.12 0 001.8-2.27 8.22 8.22 0 01-2.6 1 4.1 4.1 0 00-6.99 3.74 11.65 11.65 0 01-8.46-4.29 4.1 4.1 0 001.27 5.48A4.07 4.07 0 01.8 7.7v.05a4.1 4.1 0 003.29 4.02 4.1 4.1 0 01-1.85.07 4.1 4.1 0 003.83 2.85A8.23 8.23 0 010 16.4a11.62 11.62 0 006.29 1.84"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="لينكد إن">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S.02 4.88.02 3.5C.02 2.12 1.13 1 2.5 1s2.48 1.12 2.48 2.5zM5 8H0v12h5V8zm7.98 0h-4.97v12h4.97v-6.3c0-4.66 6.03-5.04 6.03 0V20H24v-7.87c0-7.87-8.92-7.59-11.02-3.71V8z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="إنستغرام">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path d="M10 0C7.28 0 6.94.01 5.88.05 4.82.09 4.07.27 3.42.51A4.88 4.88 0 001.67 1.67 4.88 4.88 0 00.51 3.42C.27 4.07.09 4.82.05 5.88.01 6.94 0 7.28 0 10s.01 3.06.05 4.12c.04 1.06.22 1.81.46 2.46.25.66.59 1.22 1.16 1.75.53.57 1.09.91 1.75 1.16.65.24 1.4.42 2.46.46 1.06.04 1.4.05 4.12.05s3.06-.01 4.12-.05c1.06-.04 1.81-.22 2.46-.46a4.88 4.88 0 001.75-1.16 4.88 4.88 0 001.16-1.75c.24-.65.42-1.4.46-2.46.04-1.06.05-1.4.05-4.12s-.01-3.06-.05-4.12c-.04-1.06-.22-1.81-.46-2.46a4.88 4.88 0 00-1.16-1.75 4.88 4.88 0 00-1.75-1.16C15.93.27 15.18.09 14.12.05 13.06.01 12.72 0 10 0zm0 1.8c2.67 0 2.99.01 4.04.05.98.04 1.51.2 1.86.33.47.18.8.4 1.15.75.35.35.57.68.75 1.15.13.35.29.88.33 1.86.04 1.05.05 1.37.05 4.04s-.01 2.99-.05 4.04c-.04.98-.2 1.51-.33 1.86-.18.47-.4.8-.75 1.15-.35.35-.68.57-1.15.75-.35.13-.88.29-1.86.33-1.05.04-1.37.05-4.04.05s-2.99-.01-4.04-.05c-.98-.04-1.51-.2-1.86-.33a3.1 3.1 0 01-1.15-.75 3.1 3.1 0 01-.75-1.15c-.13-.35-.29-.88-.33-1.86-.04-1.05-.05-1.37-.05-4.04s.01-2.99.05-4.04c.04-.98.2-1.51.33-1.86.18-.47.4-.8.75-1.15.35-.35.68-.57 1.15-.75.35-.13.88-.29 1.86-.33 1.05-.04 1.37-.05 4.04-.05z"/>
+                                <path d="M10 13.33A3.33 3.33 0 1110 6.67a3.33 3.33 0 010 6.66zm0-8.46a5.13 5.13 0 100 10.26 5.13 5.13 0 000-10.26zM16.54 4.66a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="#features">المميزات</a></li>
+                        <li><a href="#specializations">التخصصات</a></li>
+                        <li><a href="#workshops">الورش</a></li>
+                        <li><a href="test.html">الاختبار المهني</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">الدعم</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">المساعدة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">قانوني</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                        <li><a href="#">سياسة الملفات</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مهنتي تبوك. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="landing.js"></script>
+</body>
+</html>
